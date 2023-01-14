@@ -1,6 +1,5 @@
-The Home Landing page of the Staybnb Wiki. Documentation is organized into subsections. Click on sections to view.
-
 ## Welcome to Staybnb Wiki!
+The Home Landing page of the Staybnb Wiki. Documentation is organized into subsections. Click on sections to view.
 
 ### [API Documentation](https://github.com/snowywombat/API-project/blob/dev/backend/README.md)
 API routes that are used to interact with the database.
