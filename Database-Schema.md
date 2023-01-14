@@ -1,0 +1,1 @@
+![Database schema design](https://user-images.githubusercontent.com/96889369/197718403-bb4ecea6-0373-409c-9a86-ed762baa2369.png)
