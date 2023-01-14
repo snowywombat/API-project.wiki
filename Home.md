@@ -5,7 +5,7 @@ The Home Landing page of the Staybnb Wiki. Documentation is organized into subse
 API routes that are used to interact with the database.
 
 ### [Database Schema](https://github.com/snowywombat/API-project/wiki/Database-Schema)
-Schema of the SQlite3 database.
+Schema of the SQLite3 database.
 
 ### [Feature List](https://github.com/snowywombat/API-project/wiki/Feature-List)
 Details on the app features.
