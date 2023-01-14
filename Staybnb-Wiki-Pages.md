@@ -1,4 +1,4 @@
-The Home Landing page of the Staybnb Wiki. Documentation is organized into subsections. Click to view.
+The Home Landing page of the Staybnb Wiki. Documentation is organized into subsections. Click on sections to view.
 
 # Welcome to Staybnb Wiki!
 
