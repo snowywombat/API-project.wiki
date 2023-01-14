@@ -1,0 +1,1 @@
+The Home Landing page of the Staybnb Wiki. Documentation is organized into subsections that are clickable.
