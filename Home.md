@@ -1,5 +1,5 @@
-## Welcome to Staybnb Wiki!
-The Home Landing page of the Staybnb Wiki. Documentation is organized into subsections. Click on sections to view.
+## Welcome to Heirbnb Wiki!
+The Home Landing page of the Heirbnb Wiki. Documentation is organized into subsections. Click on sections to view.
 
 ### [API Documentation](https://github.com/snowywombat/API-project/wiki/API-Documentation)
 API routes that are used to interact with the database.
